@@ -1,22 +1,47 @@
 <div align="center">
-  <img src="./assets/solar-system.svg" alt="Solar System" width="100%" />
+  <a href="https://github.com/Chaimaekit/Events_Project">
+    <img src="./assets/solar-system.svg" alt="Solar System" width="100%" />
+  </a>
   <p><em>I am the sun; my languages are the planets and my projects their moons.</em></p>
-  <img src="./assets/sun-bio.svg" alt="The Sun" width="100%" />
+  <a href="https://github.com/Chaimaekit">
+    <img src="./assets/sun-bio.svg" alt="The Sun" width="100%" />
+  </a>
 </div>
 
 <table>
   <tr>
-    <td width="50%"><img src="./assets/moon-1.svg" alt="Moon 01" width="100%" /></td>
-    <td width="50%"><img src="./assets/moon-2.svg" alt="Moon 02" width="100%" /></td>
+    <td width="50%">
+      <a href="https://github.com/Chaimaekit/Events_Project">
+        <img src="./assets/moon-1.svg" alt="Moon 01 - Events_Project" width="100%" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Chaimaekit/chaimaekit">
+        <img src="./assets/moon-2.svg" alt="Moon 02 - chaimaekit" width="100%" />
+      </a>
+    </td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/moon-3.svg" alt="Moon 03" width="100%" /></td>
-    <td width="50%"><img src="./assets/moon-4.svg" alt="Moon 04" width="100%" /></td>
+    <td width="50%">
+      <a href="https://github.com/Chaimaekit/waste_classification">
+        <img src="./assets/moon-3.svg" alt="Moon 03 - waste_classification" width="100%" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Chaimaekit/opsflow">
+        <img src="./assets/moon-4.svg" alt="Moon 04 - opsflow" width="100%" />
+      </a>
+    </td>
   </tr>
 </table>
 
 <div align="center">
-  <img src="./assets/planets.svg" alt="Planets" width="100%" />
+  <a href="https://github.com/Chaimaekit?tab=repositories">
+    <img src="./assets/planets.svg" alt="Planets" width="100%" />
+  </a>
   <br />
-  <img src="./assets/orbit-log.svg" alt="Orbit Log" width="100%" />
+  <a href="https://github.com/Chaimaekit">
+    <img src="./assets/orbit-log.svg" alt="Orbit Log" width="100%" />
+  </a>
+  <p><a href="https://github.com/Chaimaekit">GitHub</a> · <a href="https://chaimaa-eljerrar-portfolio.vercel.app/">Website</a> · <a href="https://github.com/Chaimaekit?tab=repositories">All Repositories</a></p>
 </div>

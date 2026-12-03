@@ -1,8 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="240" viewBox="0 0 840 240">
   <defs>
+    <style>
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.2; }
+        50% { opacity: 0.95; }
+      }
+      @keyframes sunPulse {
+        0%, 100% { opacity: 0.72; }
+        50% { opacity: 1; }
+      }
+      @keyframes orbitFlow {
+        to { stroke-dashoffset: -28; }
+      }
+      @keyframes planetFloat {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-4px); }
+      }
+      .star-twinkle { animation: twinkle 3.6s ease-in-out infinite; }
+      .sun-pulse { animation: sunPulse 4s ease-in-out infinite; }
+      .orbit-flow { animation: orbitFlow 3s linear infinite; }
+      .planet-float { animation: planetFloat 4.5s ease-in-out infinite; }
+    </style>
     <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.55"/>
-      <stop offset="55%" stop-color="#d97706" stop-opacity="0.18"/>
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.6"/>
+      <stop offset="55%" stop-color="#d97706" stop-opacity="0.2"/>
       <stop offset="100%" stop-color="#080c16" stop-opacity="0"/>
     </radialGradient>
     <clipPath id="avatarClip">
@@ -10,34 +31,34 @@
     </clipPath>
   </defs>
   <rect x="1" y="1" width="838" height="238" rx="14" fill="#080c16" stroke="#182036" stroke-width="1.5"/>
-  <circle cx="381.3" cy="226.0" r="0.7" fill="#cbd5e1" opacity="0.25"/>
-  <circle cx="414.0" cy="230.0" r="1.1" fill="#cbd5e1" opacity="0.40"/>
-  <circle cx="446.7" cy="14.0" r="1.6" fill="#cbd5e1" opacity="0.55"/>
-  <circle cx="479.4" cy="18.0" r="0.7" fill="#cbd5e1" opacity="0.70"/>
-  <circle cx="512.1" cy="22.0" r="1.1" fill="#cbd5e1" opacity="0.25"/>
-  <circle cx="544.8" cy="26.0" r="1.6" fill="#cbd5e1" opacity="0.40"/>
-  <circle cx="577.5" cy="30.0" r="0.7" fill="#cbd5e1" opacity="0.55"/>
-  <circle cx="610.2" cy="34.0" r="1.1" fill="#cbd5e1" opacity="0.70"/>
-  <circle cx="642.9" cy="38.1" r="1.6" fill="#cbd5e1" opacity="0.25"/>
-  <circle cx="675.6" cy="42.1" r="0.7" fill="#cbd5e1" opacity="0.40"/>
-  <circle cx="708.3" cy="46.1" r="1.1" fill="#cbd5e1" opacity="0.55"/>
-  <circle cx="741.0" cy="50.1" r="1.6" fill="#cbd5e1" opacity="0.70"/>
-  <circle cx="773.7" cy="54.1" r="0.7" fill="#cbd5e1" opacity="0.25"/>
-  <circle cx="806.4" cy="58.1" r="1.1" fill="#cbd5e1" opacity="0.40"/>
-  <circle cx="19.0" cy="62.1" r="1.6" fill="#cbd5e1" opacity="0.55"/>
-  <circle cx="51.7" cy="66.1" r="0.7" fill="#cbd5e1" opacity="0.70"/>
-  <circle cx="84.4" cy="70.1" r="1.1" fill="#cbd5e1" opacity="0.25"/>
-  <circle cx="117.1" cy="74.1" r="1.6" fill="#cbd5e1" opacity="0.40"/>
-  <circle cx="149.8" cy="78.2" r="0.7" fill="#cbd5e1" opacity="0.55"/>
-  <circle cx="182.5" cy="82.2" r="1.1" fill="#cbd5e1" opacity="0.70"/>
-  <circle cx="215.2" cy="86.2" r="1.6" fill="#cbd5e1" opacity="0.25"/>
-  <circle cx="247.9" cy="90.2" r="0.7" fill="#cbd5e1" opacity="0.40"/>
-  <circle cx="280.6" cy="94.2" r="1.1" fill="#cbd5e1" opacity="0.55"/>
-  <circle cx="313.3" cy="98.2" r="1.6" fill="#cbd5e1" opacity="0.70"/>
-  <circle cx="346.0" cy="102.2" r="0.7" fill="#cbd5e1" opacity="0.25"/>
-  <circle cx="378.7" cy="106.2" r="1.1" fill="#cbd5e1" opacity="0.40"/>
-  <circle cx="411.4" cy="110.2" r="1.6" fill="#cbd5e1" opacity="0.55"/>
-  <circle cx="444.1" cy="114.3" r="0.7" fill="#cbd5e1" opacity="0.70"/>
+  <circle cx="381.3" cy="226.0" r="0.7" fill="#cbd5e1" opacity="0.45" class="star-twinkle" style="animation-delay: 0.0s"/>
+  <circle cx="414.0" cy="230.0" r="1.1" fill="#cbd5e1" opacity="0.45"/>
+  <circle cx="446.7" cy="14.0" r="1.6" fill="#cbd5e1" opacity="0.45" class="star-twinkle" style="animation-delay: 1.2s"/>
+  <circle cx="479.4" cy="18.0" r="0.7" fill="#cbd5e1" opacity="0.45"/>
+  <circle cx="512.1" cy="22.0" r="1.1" fill="#cbd5e1" opacity="0.45" class="star-twinkle" style="animation-delay: 2.4s"/>
+  <circle cx="544.8" cy="26.0" r="1.6" fill="#cbd5e1" opacity="0.45"/>
+  <circle cx="577.5" cy="30.0" r="0.7" fill="#cbd5e1" opacity="0.45" class="star-twinkle" style="animation-delay: 3.6s"/>
+  <circle cx="610.2" cy="34.0" r="1.1" fill="#cbd5e1" opacity="0.45"/>
+  <circle cx="642.9" cy="38.1" r="1.6" fill="#cbd5e1" opacity="0.45" class="star-twinkle" style="animation-delay: 0.6s"/>
+  <circle cx="675.6" cy="42.1" r="0.7" fill="#cbd5e1" opacity="0.45"/>
+  <circle cx="708.3" cy="46.1" r="1.1" fill="#cbd5e1" opacity="0.45" class="star-twinkle" style="animation-delay: 1.8s"/>
+  <circle cx="741.0" cy="50.1" r="1.6" fill="#cbd5e1" opacity="0.45"/>
+  <circle cx="773.7" cy="54.1" r="0.7" fill="#cbd5e1" opacity="0.45" class="star-twinkle" style="animation-delay: 3.0s"/>
+  <circle cx="806.4" cy="58.1" r="1.1" fill="#cbd5e1" opacity="0.45"/>
+  <circle cx="19.0" cy="62.1" r="1.6" fill="#cbd5e1" opacity="0.45" class="star-twinkle" style="animation-delay: 0.0s"/>
+  <circle cx="51.7" cy="66.1" r="0.7" fill="#cbd5e1" opacity="0.45"/>
+  <circle cx="84.4" cy="70.1" r="1.1" fill="#cbd5e1" opacity="0.45" class="star-twinkle" style="animation-delay: 1.2s"/>
+  <circle cx="117.1" cy="74.1" r="1.6" fill="#cbd5e1" opacity="0.45"/>
+  <circle cx="149.8" cy="78.2" r="0.7" fill="#cbd5e1" opacity="0.45" class="star-twinkle" style="animation-delay: 2.4s"/>
+  <circle cx="182.5" cy="82.2" r="1.1" fill="#cbd5e1" opacity="0.45"/>
+  <circle cx="215.2" cy="86.2" r="1.6" fill="#cbd5e1" opacity="0.45" class="star-twinkle" style="animation-delay: 3.6s"/>
+  <circle cx="247.9" cy="90.2" r="0.7" fill="#cbd5e1" opacity="0.45"/>
+  <circle cx="280.6" cy="94.2" r="1.1" fill="#cbd5e1" opacity="0.45" class="star-twinkle" style="animation-delay: 0.6s"/>
+  <circle cx="313.3" cy="98.2" r="1.6" fill="#cbd5e1" opacity="0.45"/>
+  <circle cx="346.0" cy="102.2" r="0.7" fill="#cbd5e1" opacity="0.45" class="star-twinkle" style="animation-delay: 1.8s"/>
+  <circle cx="378.7" cy="106.2" r="1.1" fill="#cbd5e1" opacity="0.45"/>
+  <circle cx="411.4" cy="110.2" r="1.6" fill="#cbd5e1" opacity="0.45" class="star-twinkle" style="animation-delay: 3.0s"/>
+  <circle cx="444.1" cy="114.3" r="0.7" fill="#cbd5e1" opacity="0.45"/>
   
   <text x="28" y="34" fill="#fbbf24" font-family="monospace" font-size="12" font-weight="bold" letter-spacing="1.5">PLANETS</text>
   
