@@ -1,6 +1,6 @@
 <div align="center">
   <img src="./assets/solar-system.svg" alt="Solar System" width="100%" />
-  <p><em>I am the sun; my languages are the planets and my projects their moons.</em></p>
+  <p><em>Only when it's dark enough, can we see the stars.</em></p>
   <img src="./assets/sun-bio.svg" alt="The Sun" width="100%" />
 </div>
 
