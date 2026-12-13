@@ -101,12 +101,12 @@
   <g class="planet-float" style="animation-delay: 0.0s">
     <circle cx="468.6" cy="162.4" r="17" fill="#3178c6" stroke="#080c16" stroke-width="2"/>
     <text x="468.6" y="166.4" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="11" font-weight="bold">TY</text>
-    <text x="468.6" y="193.4" text-anchor="middle" fill="#cbd5e1" font-family="monospace" font-size="11">TypeScript 40%</text>
+    <text x="468.6" y="193.4" text-anchor="middle" fill="#cbd5e1" font-family="monospace" font-size="11">TypeScript 42%</text>
   </g>
   <g class="planet-float" style="animation-delay: 0.7s">
     <circle cx="573.0" cy="245.7" r="17" fill="#3572A5" stroke="#080c16" stroke-width="2"/>
     <text x="573.0" y="249.7" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="11" font-weight="bold">PY</text>
-    <text x="573.0" y="276.7" text-anchor="middle" fill="#cbd5e1" font-family="monospace" font-size="11">Python 29%</text>
+    <text x="573.0" y="276.7" text-anchor="middle" fill="#cbd5e1" font-family="monospace" font-size="11">Python 28%</text>
   </g>
   <g class="planet-float" style="animation-delay: 1.4s">
     <circle cx="319.1" cy="308.6" r="17" fill="#e34c26" stroke="#080c16" stroke-width="2"/>

@@ -65,13 +65,13 @@
   <rect x="28" y="54" width="16" height="16" rx="4" fill="#3178c6"/>
   <text x="54" y="66" fill="#f1f5f9" font-family="sans-serif" font-size="13" font-weight="bold">TypeScript</text>
   <rect x="210" y="56" width="520" height="12" rx="6" fill="#161f36"/>
-  <rect x="210" y="56" width="208" height="12" rx="6" fill="#3178c6"/>
-  <text x="812" y="66" text-anchor="end" fill="#cbd5e1" font-family="monospace" font-size="12">40%</text>
+  <rect x="210" y="56" width="218" height="12" rx="6" fill="#3178c6"/>
+  <text x="812" y="66" text-anchor="end" fill="#cbd5e1" font-family="monospace" font-size="12">42%</text>
   <rect x="28" y="88" width="16" height="16" rx="4" fill="#3572A5"/>
   <text x="54" y="100" fill="#f1f5f9" font-family="sans-serif" font-size="13" font-weight="bold">Python</text>
   <rect x="210" y="90" width="520" height="12" rx="6" fill="#161f36"/>
-  <rect x="210" y="90" width="150" height="12" rx="6" fill="#3572A5"/>
-  <text x="812" y="100" text-anchor="end" fill="#cbd5e1" font-family="monospace" font-size="12">29%</text>
+  <rect x="210" y="90" width="145" height="12" rx="6" fill="#3572A5"/>
+  <text x="812" y="100" text-anchor="end" fill="#cbd5e1" font-family="monospace" font-size="12">28%</text>
   <rect x="28" y="122" width="16" height="16" rx="4" fill="#e34c26"/>
   <text x="54" y="134" fill="#f1f5f9" font-family="sans-serif" font-size="13" font-weight="bold">HTML</text>
   <rect x="210" y="124" width="520" height="12" rx="6" fill="#161f36"/>
