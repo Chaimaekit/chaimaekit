@@ -16,20 +16,20 @@
       </a>
     </td>
     <td width="50%">
-      <a href="https://github.com/Chaimaekit/netre-sec-mcp">
-        <img src="./assets/moon-2.svg" alt="Moon 02 - netre-sec-mcp" width="100%" />
+      <a href="https://github.com/Chaimaekit/A-star">
+        <img src="./assets/moon-2.svg" alt="Moon 02 - A-star" width="100%" />
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <a href="https://github.com/Chaimaekit/chaimaekit">
-        <img src="./assets/moon-3.svg" alt="Moon 03 - chaimaekit" width="100%" />
+      <a href="https://github.com/Chaimaekit/netre-sec-mcp">
+        <img src="./assets/moon-3.svg" alt="Moon 03 - netre-sec-mcp" width="100%" />
       </a>
     </td>
     <td width="50%">
-      <a href="https://github.com/Chaimaekit/waste_classification">
-        <img src="./assets/moon-4.svg" alt="Moon 04 - waste_classification" width="100%" />
+      <a href="https://github.com/Chaimaekit/chaimaekit">
+        <img src="./assets/moon-4.svg" alt="Moon 04 - chaimaekit" width="100%" />
       </a>
     </td>
   </tr>
