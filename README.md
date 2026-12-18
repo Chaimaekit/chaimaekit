@@ -2,7 +2,7 @@
   <a href="https://github.com/Chaimaekit/Events_Project">
     <img src="./assets/solar-system.svg" alt="Solar System" width="100%" />
   </a>
-  <p><em>Only when it's dark enough, can we see the stars.</em></p>
+  <p><em>I am the sun; my languages are the planets and my projects their moons.</em></p>
   <a href="https://github.com/Chaimaekit">
     <img src="./assets/sun-bio.svg" alt="The Sun" width="100%" />
   </a>
@@ -16,20 +16,20 @@
       </a>
     </td>
     <td width="50%">
-      <a href="https://github.com/Chaimaekit/chaimaekit">
-        <img src="./assets/moon-2.svg" alt="Moon 02 - chaimaekit" width="100%" />
+      <a href="https://github.com/Chaimaekit/netre-sec-mcp">
+        <img src="./assets/moon-2.svg" alt="Moon 02 - netre-sec-mcp" width="100%" />
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <a href="https://github.com/Chaimaekit/waste_classification">
-        <img src="./assets/moon-3.svg" alt="Moon 03 - waste_classification" width="100%" />
+      <a href="https://github.com/Chaimaekit/chaimaekit">
+        <img src="./assets/moon-3.svg" alt="Moon 03 - chaimaekit" width="100%" />
       </a>
     </td>
     <td width="50%">
-      <a href="https://github.com/Chaimaekit/opsflow">
-        <img src="./assets/moon-4.svg" alt="Moon 04 - opsflow" width="100%" />
+      <a href="https://github.com/Chaimaekit/waste_classification">
+        <img src="./assets/moon-4.svg" alt="Moon 04 - waste_classification" width="100%" />
       </a>
     </td>
   </tr>
